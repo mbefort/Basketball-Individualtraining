@@ -1,0 +1,573 @@
+body{
+background-image: url("BasketballHintergrund.jpg");
+background-size: cover;
+background-position: center;
+background-repeat: no-repeat;
+color: black;	
+padding: 0.25em;
+	margin-left: auto;
+	margin-right: auto;
+	max-width: max-content;
+	text-align: center;	
+	font-size: 40px;
+	font-family: arial;
+}
+img
+ {
+width: 450px;	 	 
+ }
+
+h1
+ {
+	font-size: 65px; 
+	margin-left: auto;
+	margin-right: auto;
+	max-width: max-content;
+	text-align: center;
+	color: black;
+font-family: arial;	
+ }
+ 
+ h2
+ {
+ 	font-size: 45px;
+ 	margin-left: auto;
+	margin-right: auto;
+	max-width: max-content;
+	text-align: center;
+	color: black;
+font-family: arial;	
+ }
+ 
+ a
+ {
+ 	color: blue;
+ 	font-size: 26px;
+ 	display: inline-block;
+ 	margin: 30px;
+ 	margin-right: 40px;
+ }
+body{
+background: linear-gradient(to bottom, yellow, orange);
+color: black;	
+padding: 0.25em;
+	margin-left: auto;
+	margin-right: auto;
+	max-width: max-content;
+	text-align: center;	
+	font-size: 40px;
+	font-family: arial;
+}
+img
+ {
+width: 450px;	 	 
+ }
+
+h1
+ {
+	font-size: 65px; 
+	margin-left: auto;
+	margin-right: auto;
+	max-width: max-content;
+	text-align: center;
+	color: black;
+font-family: arial;	
+ }
+ 
+ h2
+ {
+ 	font-size: 45px;
+ 	margin-left: auto;
+	margin-right: auto;
+	max-width: max-content;
+	text-align: center;
+	color: black;
+font-family: arial;	
+ }
+ 
+ a
+ {
+ 	color: blue;
+ 	font-size: 26px;
+ 	display: inline-block;
+ 	margin: 30px;
+ 	margin-right: 40px;
+ }
+ 
+<html>
+<head>
+    <title>Basketball Adventure</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Willkommen auf dem Basketball-Court
+</h1>
+
+<h2>
+Section: "Individualtraining"
+</h2>
+
+<img src="Basketball-Court.jpg">
+
+<p>
+Wähle dir nun deine gewünschte Kategorie aus!
+</p>
+
+<p>
+<a href="Dribbling.html">Dribbling</a>
+<a href="Korbleger.html">Korbleger</a>
+<a href="Werfen.html">Werfen</a>
+<a href="Passen.html">Passen</a>
+
+</body>
+</html>
+    
+<html>
+<head>
+    <title>Korbleger</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Beidbeiniger Powermove</h1>
+
+<p>
+Schaue dir das folgende Video an.
+</p>
+<p style="font-size: 30px;">
+Achte dabei besonders auf: 
+<ol style="font-size:30px; text-align: left;">
+<li> Anlauf inklusive Dribbling</li>
+<li> Schrittfolge ab dem Moment, wenn er den Ball festhält</li>
+<li> Absprung </li>
+<li> Abwurf des Balls </li>
+<li> Treffpunkt am Brett </li>
+</ol>
+</p>
+
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/YKpwIRG6puM?si=Y5Jj3LriiDqMlpcY" 
+        title="BeidbeinigerPowermove" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+<p style="font-size:30px;"> Wenn Du diesen Korbleger beherrschst, wähle Dir eine <a href="Korbleger.html">weitere Korblegerversion</a> oder ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+
+</body>
+</html>
+<html>
+<head>
+    <title>Passen</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Bodenpass
+</h1>
+
+<p>
+Schaue dir das folgende Video an.
+</p>
+<p style="font-size: 30px;">
+Achte dabei besonders auf: 
+<ol style="font-size:30px; text-align: left;">
+<li> Ballposition</li>
+<li> Armbewegung</li>
+<li> Handposition am Ball vor und nach dem Pass </li>
+<li> Schritte </li>
+<li> Aufkommen des Balls auf dem Boden </li>
+</ol>
+</p>
+
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/x65KWJu5b3I?si=yDt-fr8u5YkYhfa8" 
+        title="Bodenpass" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+<p style="font-size:30px;"> Wenn Du diesen Pass beherrschst, wähle Dir eine <a href="Passen.html">weitere Passtechnik</a> oder ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+
+</body>
+</html>
+<html>
+<head>
+    <title>Passen</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Brustpass
+</h1>
+
+<p>
+Schaue dir das folgende Video an.
+</p>
+<p style="font-size: 30px;">
+Achte dabei besonders auf: 
+<ol style="font-size:30px; text-align: left;">
+<li> Ballposition</li>
+<li> Armbewegung</li>
+<li> Handposition am Ball vor und nach dem Pass </li>
+<li> Schritte </li>
+</ol>
+</p>
+
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/lD5uqNse6rw?si=sj8P0xC-1jf43rmS" 
+        title="Brustpass" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+<p style="font-size:30px;"> Wenn Du diesen Pass beherrschst, wähle Dir eine <a href="Passen.html">weitere Passtechnik</a> oder ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+
+</body>
+</html>
+<html>
+<head>
+    <title>Dribbling</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Dribbling
+</h1>
+
+<p>
+Hier kannst Du die Basics des Basketball-Handwechsel erlernen. Dazu zählen:
+</p>
+
+<p>
+<a href="HandwechselvordemKoerper.html">Handwechsel vor dem Körper</a>
+<a href="HandwechseldurchdieBeine.html">Handwechsel durch die Beine</a>
+<a href="HandwechselhinterdemRuecken.html">Handwechsel hinter dem Rücken</a>
+</p>
+<p> 
+<br><br><br>
+<br> </p>
+<p style="font-size: 30px;">
+Merke: Basketballer nutzen auch gerne den Begriff "Crossover" statt "Handwechsel". Es bedeutet jedoch das gleiche.
+</p>
+
+<p style="font-size: 30px;">
+Wenn du alle Dribbling-Skills erworben hast, wähle ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus.</p>
+
+</body>
+</html>
+
+<html>
+<head>
+    <title>Passen</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Einarmiger Pass
+</h1>
+
+<p>
+Schaue dir das folgende Video an.
+</p>
+<p style="font-size: 30px;">
+Achte dabei besonders auf: 
+<ol style="font-size:30px; text-align: left;">
+<li> Ballposition</li>
+<li> Armbewegung</li>
+<li> Handposition am Ball vor und nach dem Pass </li>
+<li> Schritte </li>
+</ol>
+</p>
+
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/Aq4fbYh6d_o?si=XQM6laNrZeQZzc9O" 
+        title="Einarmiger Pass" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+<p style="font-size:30px;"> Wenn Du diesen Pass beherrschst, wähle Dir eine <a href="Passen.html">weitere Passtechnik</a> oder ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+
+</body>
+</html>
+<html>
+<head>
+    <title>Dribbling</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Handwechsel durch die Beine
+</h1>
+
+<p>
+Schaue dir das folgende Video an.
+</p>
+<p style="font-size: 30px;">
+Achte dabei besonders auf seine <u>Ausfallschritte</u> und die <u>Position des Balls</u> unmittelbar vor und nach dem Handwechsel.</p>
+<p style="font-size: 25px;">
+Tipp: Der Ausfallschritt geht nicht gerade nach vorne.
+</p>
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/s7rXg6M04Nw?si=RwOPFa8UdgyzfJmK" 
+        title="Handwechsel durch die Beine" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+<p style="font-size:30px;"> Wenn Du diesen Handwechsel beherrschst, wähle Dir einen <a href="Dribbling.html">weiteren Handwechsel</a> oder ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+
+</body>
+</html>
+<html>
+<head>
+    <title>Basketball Adventure</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Handwechsel hinter dem Rücken
+</h1>
+
+<p>
+Schaue dir das folgende Video an.
+</p>
+<p style="font-size: 30px;">
+Achte dabei besonders auf seine <u>Schrittposition</u> und die <u>Position des Balls</u> unmittelbar vor und nach dem Handwechsel.</p>
+
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/Hy-vDCekkdw?si=JBzdtKxPNzIWeekZ" 
+        title="Handwechsel hinter dem Rücken" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+
+<p style="font-size:30px;"> Wenn Du diesen Handwechsel beherrschst, wähle Dir einen <a href="Dribbling.html">weiteren Handwechsel</a> oder ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+
+</body>
+</html>
+<html>
+<head>
+    <title>Basketball Adventure</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Handwechsel vor dem Körper
+</h1>
+
+<p>
+Schaue dir das folgende Video an.
+</p>
+<p style="font-size: 30px;">
+Achte dabei besonders auf seine <u>Schritte</u> und die <u>Position des Balls</u> unmittelbar vor und nach dem Handwechsel.
+</p>
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/7pRp8w_cLmU?si=ED6RFIPtZCxXA8Sr" 
+        title="Handwechsel vor dem Körper" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+
+<p style="font-size:30px;"> Wenn Du diesen Handwechsel beherrschst, wähle Dir einen <a href="Dribbling.html">weiteren Handwechsel</a> oder ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+
+</body>
+</html>
+<html>
+<head>
+    <title>Korbleger</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Korbleger
+</h1>
+
+
+<p style="font-size: 30px;">
+Der Korbleger ist die einfachste Methode einen Korb zu erzielen, da man den Ball sehr nah am Korb ablegen kann. Nutzt man außerdem das Brett als Hilfe, werden unterschiedliche Krafteinwirkungen leichter verziehen. </p>
+
+<p style="font-size:30px;">
+Es gibt eine Reihe verschiedener Korbleger, der Fokus soll hierbei jedoch auf <u>drei</u> verschiedenen Varianten liegen.</p>
+
+<p>
+<a href="normalerKorbleger.html">"Normaler" Korbleger</a>
+<a href="ReverseKorbleger.html">Reverse Korbleger</a>
+<a href="BeidbeinigerPowermove.html">Beidbeiniger Powermove</a>
+</p>
+<br><br><br>
+<p style="font-size: 30px;">
+Merke: Basketballer nutzen auch gerne den Begriff "Layup" statt "Korbleger". Es bedeutet jedoch das gleiche.
+</p>
+    
+ <p style="font-size:30px;"> Wenn Ihr alle Varianten des Korblegers beherrscht, dann sucht Euch ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+<html>
+<head>
+    <title>Korbleger</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+"normaler" Korbleger
+</h1>
+
+<p>
+Schaue dir das folgende Video an.
+</p>
+<p style="font-size: 30px;">
+Achte dabei besonders auf: 
+<ol style="font-size:30px; text-align: left;">
+<li> Anlauf inklusive Dribbling</li>
+<li> Schrittfolge ab dem Moment, wenn er den Ball festhält</li>
+<li> Absprung </li>
+<li> Abwurf des Balls </li>
+<li> Treffpunkt am Brett </li>
+</ol>
+</p>
+
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/DzDoY4T6nqo?si=rfbQhlBXRBkNfylm" 
+        title="normalerKorbleger" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+<p style="font-size:30px;"> Wenn Du diesen Korbleger beherrschst, wähle Dir eine <a href="Korbleger.html">weitere Korblegerversion</a> oder ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+
+</body>
+</html>
+<html>
+<head>
+    <title>Passen</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Passen
+</h1>
+
+
+<p style="font-size: 30px;">
+Basketball ist ein Teamsport, daher ist eine der wichtigsten Fähigkeiten <u>das Passen </u>. </p> 
+<p style="font-size: 30px;"> Auch hier gibt es verschiedene Pässe, abhängig von der Situation. Fast alle Pässe haben jedoch eine gemeinsame Technik, die du dir durch den <a href="Brustpass.html">Brustpass</a> aneignen solltest. Übe diesen also zunächst. </p>
+<br><br><br><br><br>
+<p style="font-size:30px;">
+Hier werden drei Pässe unterschieden: </p>
+
+<p>
+<a href="Brustpass.html">Brustpass</a>
+<a href="Bodenpass.html">Bodenpass</a>
+<a href="EinarmigerPass.html">Einarmiger Pass</a>
+</p>
+
+<p style="font-size: 30px;">
+Welchen Pass du im Spiel verwenden solltest, hängt immer von der Spielsituation und Verteidigerposition ab.
+</p>
+    
+ <p style="font-size:30px;"> Wenn Ihr alle Varianten des Passes beherrscht, dann sucht Euch ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+<html>
+<head>
+    <title>Korbleger</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Reverse Korbleger
+</h1>
+
+<p>
+Schaue dir das folgende Video an.
+</p>
+<p style="font-size: 30px;">
+Achte dabei besonders auf: 
+<ol style="font-size:30px; text-align: left;">
+<li> Anlauf inklusive Dribbling</li>
+<li> Schrittfolge ab dem Moment, wenn er den Ball festhält</li>
+<li> Absprung </li>
+<li> Abwurf des Balls </li>
+<li> Treffpunkt am Brett </li>
+</ol>
+</p>
+
+<iframe width="560" height="315" 
+        src="https://www.youtube.com/embed/Z1eNR0WKaR0?si=PRbmRdCUoJvJJo3s" 
+        title="ReverseKorbleger" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+<p style="font-size:30px;"> Wenn Du diesen Korbleger beherrschst, wähle Dir eine <a href="Korbleger.html">weitere Korblegerversion</a> oder ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
+
+</body>
+</html>
+<html>
+<head>
+    <title>Werfen</title>
+    <link rel="stylesheet" type="text/css" href="Basketball.css">
+</head>
+
+<body>
+
+<h1>
+Werfen
+</h1>
+
+<h2>
+Der Positionswurf
+</h2>
+
+<p style="font-size: 35px;">
+Der Positionswurf ist essenziell um Punkte zu erzielen, da der Weg zum Korb - und damit für einen Korbleger -  oft versperrt ist. </p>
+
+<p style="font-size: 25px;"> Nimm Dir einen (oder zwei) Partner und schaut Euch das folgende Video gemeinsam an. Kontrolliert Euch gegenseitig bei Euren Würfen. Achtet dabei auf folgende Details:
+    <ol style="font-size: 25px; text-align:left;">
+<li>Fuß- und Beinposition</li>
+<li>gesamte Körperhaltung</li>
+<li>Ballhaltung beim Start <u> und </u> während der Wurfbewegung</li>
+<li>Wie wird der Ball über den Kopf geführt?</li>
+<li>Mit welcher Hand wird der Ball geworfen?</li>
+<li>Körperposition <u>nach</u> dem Wurf</li>
+</p>
+</ol>
+
+<iframe 
+        width="560"; 
+        height="315";
+        src="https://www.youtube.com/embed/WYMLbx0SANI?si=G-3WU9hI9etOL4Cp" 
+        title="Positionswurf" 
+        frameborder="0" 
+        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+        allowfullscreen>
+    </iframe>
+    
+ <p style="font-size:30px;"> Wenn Ihr den Wurf beherrscht, dann sucht Euch ein <a href="BasketballAdventure.html">weiteres Individualtraining</a> aus. </p>
